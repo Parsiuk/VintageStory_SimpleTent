@@ -27,7 +27,7 @@ Any cloth colour and any wooden support beam will do, as long as both cloths mat
 
 ## Compatibility
 
-Made for Vintage Story 1.22.7. It has been tested in single player.
+Made for Vintage Story 1.22.7 and also works with 1.23.0-pre.1. It has been tested in single player.
 
 ## Installing
 

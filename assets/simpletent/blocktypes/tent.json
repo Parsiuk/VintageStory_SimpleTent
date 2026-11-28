@@ -64,6 +64,10 @@
 		hit: "game:block/cloth",
 		walk: "game:walk/cloth"
 	},
+	heldSounds: {
+		"invpickup": { path: "game:held/ui-inventory/cloth/ui-cloth*", pitch: { avg: 1.0, var: 0.25 }, volume: { avg: 1.0, var: 0.0 } },
+		"invplace": { path: "game:held/ui-inventory/cloth/ui-cloth*", pitch: { avg: 1.0, var: 0.25 }, volume: { avg: 1.0, var: 0.0 } }
+	},
 	heldTpIdleAnimation: "holdunderarm",
 	guiTransform: {
 		origin: { x: 0.5, y: 1, z: 0.5 },
