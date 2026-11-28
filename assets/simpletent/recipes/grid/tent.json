@@ -6,7 +6,7 @@
 				type: "block",
 				code: "game:supportbeam-*",
 				name: "wood",
-				allowedVariants: ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "purpleheart", "aged"]
+				allowedVariants: ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "purpleheart", "willow", "aged"]
 			},
 			"L": {
 				type: "item",

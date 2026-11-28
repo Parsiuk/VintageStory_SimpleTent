@@ -11,7 +11,7 @@ using Vintagestory.GameContent;
 
 namespace SimpleTent
 {
-    public class BlockTent : Block, IClaimTraverseable
+    public class BlockTent : Block
     {
         // Same limit as the vanilla bed.
         const float MinTirednessToSleep = 8;
